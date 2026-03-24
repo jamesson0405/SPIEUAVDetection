@@ -1,5 +1,0 @@
-defaults:
-  model_name: "kling-v2-1"
-  duration: 5
-  aspect_ratio: "16:9"
-  with_drone: false

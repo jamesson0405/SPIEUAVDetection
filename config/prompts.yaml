@@ -1,7 +1,0 @@
-weather:
-  fog: "Generate a realistic surveillance-style video of the same scene under dense fog. Preserve scene geometry, camera angle, and object layout. Make the atmosphere low-contrast, hazy, and visibility reduced."
-  snow: "Generate a realistic surveillance-style video of the same scene under heavy snowfall. Preserve scene geometry, camera angle, and object layout. Add dense falling snow and reduced visibility."
-  rain: "Generate a realistic surveillance-style video of the same scene under heavy rain. Preserve scene geometry, camera angle, and object layout. Add strong rain streaks, wet surfaces, and reduced visibility."
-
-drone:
-  default: "Add a small realistic drone that is difficult to detect under these weather conditions. Preserve surveillance camera perspective and realism. The drone should blend naturally into the scene and weather."
