@@ -1,4 +1,1 @@
-requests
-PyJWT
-python-dotenv
-PyYAML
+matplotlib
