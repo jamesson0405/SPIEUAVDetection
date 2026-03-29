@@ -1,10 +1,10 @@
 {
-  "num_videos": 9,
-  "total_frames": 1903,
-  "total_detected": 1903,
+  "num_videos": 6,
+  "total_frames": 1156,
+  "total_detected": 1156,
   "overall_detection_rate": 1.0,
   "mean_detection_rate": 1.0,
-  "mean_confidence_across_videos": 0.8248302406133655,
+  "mean_confidence_across_videos": 0.859988190921342,
   "stdev_detection_rate": 0.0,
-  "stdev_confidence_across_videos": 0.0662228901414174
+  "stdev_confidence_across_videos": 0.0423387569745274
 }
